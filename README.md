@@ -160,7 +160,7 @@ http://127.0.0.1:5000
 
 ## Varsayılan Admin Bilgileri
 
-`database.sql` dosyası çalıştırıldığında varsayılan bir admin kullanıcı oluşturulur.
+`database.sql` dosyası çalıştırıldığında varsayılan bir admin kullanıcısı oluşturulur.
 
 ```text
 E-posta: admin@kutuphane.com
